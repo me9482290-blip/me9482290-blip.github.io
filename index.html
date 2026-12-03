@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eng Hagar | برمجة و ذكاء اصطناعي</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Tahoma;margin:0;background:#fff1f2;color:#4a044e;background-image:linear-gradient(180deg,#fff1f2,#fdf2f8,#f5f3ff)}
+header{padding:45px 20px;background:linear-gradient(135deg,#ec4899,#a855f7,#f472b6);color:white;border-radius:0 0 35px 35px;box-shadow:0 10px 30px #f9a8d4}
+header h1{font-size:38px;margin:0}
+header h1 span{font-size:18px;background:white;color:#ec4899;padding:4px 12px;border-radius:20px}
+header p{font-size:16px;opacity:.95}
+.btn{display:inline-block;background:white;color:#db2777;font-weight:bold;padding:12px 22px;border-radius:25px;text-decoration:none;margin-top:10px;box-shadow:0 5px 15px rgba(0,0,0,.15)}
+.section{padding:20px 15px;max-width:800px;margin:auto}
+.card{background:white;padding:20px;border-radius:25px;margin-bottom:15px;text-align:right;box-shadow:0 8px 20px #fbcfe8;border:1px solid #f9a8d4}
+.card h3{margin:0 0 5px;color:#be185d}
+.card p{color:#6b7280;font-size:14px;line-height:1.6}
+.card a{display:inline-block;background:linear-gradient(90deg,#ec4899,#a855f7);color:white;padding:9px 18px;border-radius:20px;text-decoration:none;font-size:14px}
+.quran{background:white;padding:25px;border-radius:30px;box-shadow:0 10px 30px #fbcfe8;border:2px solid #f9a8d4}
+.quran h2{color:#be185d;margin-top:0}
+label{display:block;text-align:right;font-weight:bold;margin:12px 0 5px;color:#9d174d}
+select{width:100%;padding:13px;border-radius:15px;border:2px solid #f9a8d4;background:#fdf2f8;font-size:16px;color:#4a044e;outline:none}
+audio{width:100%;margin-top:15px}
+.search{width:100%;padding:12px;border-radius:20px;border:2px solid #f9a8d4;margin-top:10px}
+footer{padding:25px;color:#be185d;font-weight:bold}
+.heart{font-size:22px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💖 Eng Hagar <span>✨ GIRLS IN TECH</span></h1>
+<p>اتعلمي برمجة وذكاء اصطناعي بسهولة .. من الصفر لحد ما تبقي محترفة 👩‍💻</p>
+<a class="btn" href="#courses">ابدأي التعلم مجاناً 🚀</a>
+</header>
+
+<div class="section" id="courses">
+<div class="card">
+<h3>🐍 بايثون من الصفر 💗</h3>
+<p>هتتعلمي بايثون بطريقة سهلة جداً، وهتعملي أول مشروع ليكي بنفسك.</p>
+<a href="#">شاهدي الكورس ✨</a>
+</div>
+<div class="card">
+<h3>🌸 HTML + CSS - اعملي موقعك بنفسك</h3>
+<p>اتعلمي تعملي موقع زي ده بالظبط، بألوان بناتي وشكل يجنن.</p>
+<a href="#">شاهدي الكورس ✨</a>
+</div>
+<div class="card">
+<h3>🤖 الذكاء الاصطناعي AI</h3>
+<p>يعني ايه AI ؟ وازاي تعملي شات بوت، وتصممي صور، وتستخدمي أدوات الذكاء الاصطناعي صح.</p>
+<a href="#">شاهدي الكورس ✨</a>
+</div>
+<div class="card">
+<h3>💻 JavaScript للمبتدئات</h3>
+<p>خلي موقعك يتحرك ويبقى تفاعلي، واتعلمي أساسيات الجافا سكربت.</p>
+<a href="#">شاهدي الكورس ✨</a>
+</div>
+</div>
+
+<div class="section">
+<div class="quran">
+<h2>📖 القرآن الكريم كاملاً 🎧</h2>
+<p>اسمعي أي سورة بصوت أي شيخ تحبيه 💕</p>
+<input class="search" id="search" placeholder="🔍 دوري على سورة ... مثلا الكهف" onkeyup="filterSurah()">
+
+<label>🎙️ اختاري الشيخ:</label>
+<select id="sheikh" onchange="changeAudio()">
+<option value="ar.alafasy">مشاري راشد العفاسي</option>
+<option value="ar.abdulbasitmurattal">عبدالباسط عبدالصمد - مرتل</option>
+<option value="ar.abdulbasitmurattal">عبدالباسط عبدالصمد - مجود</option>
+<option value="ar.husary">محمود خليل الحصري</option>
+<option value="ar.husarymujawwad">محمود خليل الحصري - مجود</option>
+<option value="ar.minshawi">محمد صديق المنشاوي - مرتل</option>
+<option value="ar.minshawimujawwad">محمد صديق المنشاوي - مجود</option>
+<option value="ar.mahermuaiqly">ماهر المعيقلي</option>
+<option value="ar.muhammadayyoub">محمد أيوب</option>
+<option value="ar.hudhaify">علي الحذيفي</option>
+<option value="ar.saoodshuraym">سعود الشريم</option>
+<option value="ar.abdullahawadaljuhany">عبدالله عواد الجهني</option>
+<option value="ar.abdullahbasfar">عبدالله بصفر</option>
+<option value="ar.abdullahmatrood">عبدالله المطرود</option>
+<option value="ar.aymanswoaid">أيمن سويد</option>
+<option value="ar.azizalili">عبدالعزيز الأحمد</option>
+<option value="ar.hanirifai">هاني الرفاعي</option>
+<option value="ar.ibrahimjibreen">إبراهيم الجبرين</option>
+<option value="ar.muhammadjibreel">محمد جبريل</option>
+<option value="ar.parhizgar">شهريار برهيزكار</option>
+</select>
+
+<label>📖 اختاري السورة:</label>
+<select id="surah" onchange="changeAudio()"></select>
+
+<audio id="player" controls></audio>
+<p id="now" style="color:#db2777;font-weight:bold">الآن: سورة الفاتحة - مشاري راشد العفاسي</p>
+</div>
+</div>
+
+<footer> Made with 💖 by Eng Hagar <br> <span class="heart">🌸 ✨ 👩‍💻 ✨ 🌸</span></footer>
+
+<script>
+const surahs = ["الفاتحة","البقرة","آل عمران","النساء","المائدة","الأنعام","الأعراف","الأنفال","التوبة","يونس","هود","يوسف","الرعد","إبراهيم","الحجر","النحل","الإسراء","الكهف","مريم","طه","الأنبياء","الحج","المؤمنون","النور","الفرقان","الشعراء","النمل","القصص","العنكبوت","الروم","لقمان","السجدة","الأحزاب","سبأ","فاطر","يس","الصافات","ص","الزمر","غافر","فصلت","الشورى","الزخرف","الدخان","الجاثية","الأحقاف","محمد","الفتح","الحجرات","ق","الذاريات","الطور","النجم","القمر","الرحمن","الواقعة","الحديد","المجادلة","الحشر","الممتحنة","الصف","الجمعة","المنافقون","التغابن","الطلاق","التحريم","الملك","القلم","الحاقة","المعارج","نوح","الجن","المزمل","المدثر","القيامة","الإنسان","المرسلات","النبأ","النازعات","عبس","التكوير","الانفطار","المطففين","الانشقاق","البروج","الطارق","الأعلى","الغاشية","الفجر","البلد","الشمس","الليل","الضحى","الشرح","التين","العلق","القدر","البينة","الزلزلة","العاديات","القارعة","التكاثر","العصر","الهمزة","الفيل","قريش","الماعون","الكوثر","الكافرون","النصر","المسد","الإخلاص","الفلق","الناس"];
+const sel = document.getElementById('surah');
+surahs.forEach((name,i)=>{
+let o=document.createElement('option');
+o.value=i+1; o.text=name+" - "+(i+1);
+sel.appendChild(o);
+});
+function changeAudio(){
+let sheikh=document.getElementById('sheikh').value;
+let surah=document.getElementById('surah').value;
+let sheikhName=document.getElementById('sheikh').options[document.getElementById('sheikh').selectedIndex].text;
+let player=document.getElementById('player');
+player.src=`https://cdn.islamic.network/quran/audio/128/${sheikh}/${surah}.mp3`;
+document.getElementById('now').innerText=`الآن: سورة ${surahs[surah-1]} - ${sheikhName}`;
+player.play();
+}
+function filterSurah(){
+let q=document.getElementById('search').value;
+let opts=sel.options;
+for(let o of opts){ o.style.display = o.text.includes(q) ? "" : "none"; }
+}
+changeAudio();
+</script>
+</body>
+</html>
