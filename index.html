@@ -3,132 +3,251 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAMO ELKAREF 🔥</title>
+<title>Eng Hagar 👩‍💻 | اتعلم برمجة وذكاء اصطناعي</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif}
-body{background:#fff7ed;color:#222;padding-bottom:90px}
-.top{background:linear-gradient(135deg,#ff0055,#ff9900);color:#fff;text-align:center;padding:30px 15px 22px;border-radius:0 0 35px 35px}
-.top h1{font-size:38px;line-height:1.1}
-.top p{margin-top:10px;font-size:16px}
-.top .pill{background:#fff;color:#ff0055;padding:8px 16px;border-radius:50px;display:inline-block;margin-top:12px;font-weight:900}
-.music{margin:15px;background:#111;color:#fff;border-radius:22px;padding:15px;text-align:center}
-.music h3{color:#FFD700;font-size:20px}
-.music iframe{width:100%;height:210px;border-radius:15px;border:0;margin-top:10px}
-.btn{display:block;text-align:center;padding:14px;border-radius:50px;font-weight:900;margin:8px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer}
-.btn-pink{background:#ff0055;color:#fff}
-.btn-green{background:#25D366;color:#fff}
-.btn-yellow{background:#FFD700;color:#000}
-.btn-black{background:#111;color:#fff}
-.btn-white{background:#fff;color:#111;border:2px solid #eee}
-.card{background:#fff;margin:15px;border-radius:24px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08)}
-.card img{width:100%;height:170px;object-fit:cover}
-.card-body{padding:16px}
-.card-body h3{font-size:20px;margin-bottom:6px}
-.card-body p{color:#666;line-height:1.7;font-size:14px}
-iframe{width:100%;border-radius:14px;margin-top:10px;aspect-ratio:16/9;border:0}
-input,select{width:100%;padding:13px;border-radius:14px;border:2px solid #ffe0b2;background:#fff;margin:8px 0;font-size:16px}
-.ayah{background:#fff9f0;border:1px solid #ffe0b2;padding:12px;border-radius:14px;margin-bottom:8px;line-height:2.1;font-size:19px}
-.ayah b{color:#ff0055}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:10px}
-.item{background:#fff7ed;border:2px solid #ffe0b2;border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer}
-.item b{display:block;color:#ff0055}
-.item span{font-size:11px;color:#888}
-.item:active{background:#ff0055}
-.item:active b,.item:active span{color:#fff}
-.nav{position:fixed;bottom:10px;left:10px;right:10px;background:#111;display:flex;gap:6px;padding:8px;border-radius:50px;z-index:999}
-.nav button{flex:1;padding:12px 4px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:13px;cursor:pointer}
-.nav button.active{background:#FFD700;color:#000}
-.bot{background:linear-gradient(135deg,#FFD700,#ff0055);color:#fff;border-radius:24px;padding:20px;margin:15px;text-align:center}
-.bot h2{font-size:24px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:#0b0714;color:#fff;padding-bottom:120px}
+.top{background:linear-gradient(135deg,#7c3aed,#ec4899,#06b6d4);padding:35px 15px 25px;text-align:center;border-radius:0 0 35px 35px}
+.top h1{font-size:48px;line-height:1.1}
+.top p{margin-top:10px;line-height:1.9;font-weight:700}
+.pill{background:#fff;color:#7c3aed;padding:8px 18px;border-radius:50px;display:inline-block;margin-top:12px;font-weight:900}
+.card{background:#171021;margin:14px;border-radius:26px;overflow:hidden;border:1px solid #333}
+.card-body{padding:18px}.card-body h3{font-size:21px;margin-bottom:8px}.card-body p{color:#bbb;line-height:1.9;font-size:14.5px}
+.btn{display:block;text-align:center;padding:14px;border-radius:50px;font-weight:900;margin:8px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer;color:#fff}
+.btn-purple{background:#7c3aed}.btn-pink{background:#ec4899}.btn-green{background:#22c55e}.btn-yellow{background:#FFD700;color:#000}.btn-black{background:#000;border:1px solid #444}.btn-white{background:#fff;color:#111}.btn-blue{background:#06b6d4}.btn-orange{background:#ff6b00}
+input,select,textarea{width:100%;padding:13px;border-radius:14px;border:2px solid #333;background:#1e152e;color:#fff;margin:8px 0;font-size:16px;outline:none}
+input:focus,textarea:focus{border-color:#ec4899}
+.code-box{background:#000;color:#00ff88;padding:14px;border-radius:14px;direction:ltr;text-align:left;font-family:monospace;white-space:pre-wrap;margin:10px 0;line-height:1.7}
+.ayah-box{background:#1e152e;border:1px solid #FFD700;padding:14px;border-radius:16px;line-height:2.1;font-size:19px;margin:10px 0}.ayah-box b{color:#FFD700}
+.nav{position:fixed;bottom:10px;left:8px;right:8px;background:#120a1e;display:flex;gap:4px;padding:7px;border-radius:50px;z-index:999;overflow-x:auto;border:1px solid #333}
+.nav button{flex:1;min-width:60px;padding:10px 2px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:11px;cursor:pointer;white-space:nowrap}.nav button.active{background:#FFD700;color:#000}
+.section-title{text-align:center;margin:20px 10px 4px;font-size:22px;font-weight:900}.section-title span{color:#ec4899}
+.leader-row{display:flex;justify-content:space-between;background:#1e152e;border:1px solid #333;padding:11px;border-radius:14px;margin-bottom:8px}.rank{width:34px;height:34px;border-radius:50%;background:#FFD700;color:#000;display:flex;align-items:center;justify-content:center;font-weight:900}
+.chat-box{height:260px;overflow-y:auto;background:#0f0a18;border:1px solid #333;border-radius:14px;padding:10px}
+.chat-msg{background:#1e152e;padding:10px;border-radius:14px;margin-bottom:8px;line-height:1.7}.chat-msg.me{background:#7c3aed}
+.preview{background:#fff;color:#000;padding:20px;border-radius:16px;text-align:center;margin-top:10px}
+.counter{display:inline-block;background:#FFD700;color:#000;padding:5px 12px;border-radius:20px;font-weight:900}
+.job-row{background:#1e152e;border:1px solid #333;padding:12px;border-radius:14px;margin-bottom:8px}
+.badge{display:inline-block;background:#ec4899;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:900}
 </style>
 </head>
 <body>
 
 <div class="top">
-<h1>🔥 HAMO<br>ELKAREF 🔥</h1>
-<p>برمجة 💻 • قرآن 📖 • بوتات 🤖<br>هنا هتبقى وحش المجال 😎</p>
-<span class="pill">✨ الولا حمو راح الولا حمو جه ✨</span>
+<h1>👩‍💻 Eng<br>Hagar ✨</h1>
+<p>اتعلم برمجة وذكاء اصطناعي بسهولة<br>من الصفر للاحتراف - بالعامية المصرية 😍</p>
+<span class="pill">🔥 أول موقع عربي فيه 6 أفكار محدش عملها ✨</span>
+<p style="font-size:13px;margin-top:10px">🎤 اتكلم • 📖 قرآن • 🏗️ ابني موقعك • 🔥 تحدي • 🤖 صوت • 💰 شغل حقيقي</p>
 </div>
 
-<!-- المزيكا -->
-<div class="music">
-<h3>🎧 اسمع أغنيتك يا حمو 🎤🔥</h3>
-<p style="font-size:13px;color:#ccc;margin-top:5px">الولا حمو راح الولا حمو جه 🎶</p>
-<!-- فيديو الأغنية الأصلي -->
-<iframe src="https://www.youtube.com/embed/kzvbWpO55q0?rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-<button class="btn btn-yellow" onclick="document.querySelector('.music iframe').src='https://www.youtube.com/embed/kzvbWpO55q0?autoplay=1'">▶️ شغل الأغنية 🎶</button>
-</div>
-
-<!-- ازرار سريعة -->
-<div style="padding:0 15px">
-<a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو عايز استفسر">💬 واتساب 01096275050</a>
-<a class="btn btn-black" href="tel:01096275050">📞 اتصل بيا 01096275050</a>
-</div>
-
-<!-- برمجة -->
-<div id="code">
-<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍 بايثون من الصفر 😍</h3><p>هتتعلم تعمل ألعاب وبوتات وذكاء اصطناعي، شرح سهل وبالعامية.</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس بايثون">احجز بايثون 💖</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛 جافا سكريبت - اعمل موقع زي ده 😎</h3><p>هتعمل موقعك بنفسك بعد الكورس ده.</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احجز كورس جافا سكريبت">احجز JS ✨</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80"><div class="card-body"><h3>🤖 ذكاء اصطناعي 🔥</h3><p>اعمل صور وبوتات بالذكاء الاصطناعي.</p><iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe></div></div>
-</div>
-
-<!-- قرآن -->
-<div id="quran" style="display:none">
-<div class="card"><div class="card-body"><h3>📖 القرآن كله - 114 سورة 🕌✨</h3><p>دور على أي سورة ودوس عليها 👇</p>
-<input id="searchInput" placeholder="🔍 دور... يس، الكهف، الفاتحة" oninput="filterSurahs()">
-<div style="text-align:center">
-<button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('عم')">جزء عم 🌸</button>
-<button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('تبارك')">تبارك ✨</button>
-<button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('all')">الكل 📖</button>
-</div>
-<select id="sheikhSelect">
-<option value="ar.alafasy">مشاري العفاسي 🎧</option>
-<option value="ar.ahmedajamy">أحمد العجمي 🎧</option>
-<option value="ar.azizalili">عبد الباسط 🎧</option>
-<option value="ar.husary">الحصري 🎧</option>
-<option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option>
-<option value="ar.minshawi">المنشاوي 🎧</option>
-</select>
+<!-- 1 + 5 : اتكلم مع الكود + اسأل بالصوت -->
+<div class="card"><div class="card-body">
+<h3>🎤✨ اتكلم مع الكود - محدش عملها قبل كده</h3>
+<p>دوس على الزرار وقول بصوتك: "عايز زرار أحمر" أو "عايز عنوان كبير" أو "عايز صورة"، والموقع هيكتبلك الكود لوحده ويفهمك.</p>
+<button class="btn btn-pink" onclick="startVoiceCode()">🎤 اتكلم والكود يتكتب لوحده ✨</button>
+<p id="voiceText" style="text-align:center;color:#FFD700;font-weight:900">لسه مقولتش حاجة 😅</p>
+<div class="code-box" id="voiceCode">// الكود هيظهر هنا...</div>
+<div id="voicePreview" class="preview" style="display:none"></div>
+<button class="btn btn-blue" onclick="askVoice()">🤖 اسأل Eng Hagar بالصوت 🔊</button>
+<p style="font-size:12px;text-align:center">لو الموبايل مش داعم الصوت، اكتب تحت 👇</p>
+<input id="textCodeInput" placeholder="اكتب: عايز زرار أحمر...">
+<button class="btn btn-purple" onclick="makeCodeFromText()">✨ اعمل الكود من كلامي</button>
 </div></div>
-<div class="card"><div class="card-body"><h3 id="surahTitle">دوس على أي سورة من تحت 👇😍</h3><audio id="player" controls style="width:100%"></audio><div id="ayahs"></div></div></div>
-<div class="card"><div class="card-body"><h3>📚 كل السور - دوس على أي واحدة</h3></div><div class="grid" id="surahGrid"></div></div>
-</div>
 
-<!-- بوت -->
-<div id="bot" style="display:none">
-<div class="bot"><h2>🤖 بوت حمو ELKAREF 🔥</h2><p style="margin-top:8px;line-height:1.7">بيرد تلقائي 💬<br>بيبعت قرآن 📖<br>بيعلم برمجة 💻<br>شغال 24 ساعة ⏰</p></div>
-<div class="card"><div class="card-body"><h3>⚡ عايز تنصب البوت؟ 😎</h3><p>دوس على الزرار، هيفتح واتساب، ابعت "عايز البوت" وحمو هيبعتلك التنصيب في 5 دقايق.</p>
-<a class="btn btn-green" href="https://wa.me/201096275050?text=عايز انصب بوت حمو ELKAREF 🔥">📥 نصب البوت من هنا 💬</a>
-<a class="btn btn-black" href="tel:01096275050">📞 اتصل للتنصيب 01096275050</a>
-</div></div>
+<!-- 2 : برمجة + قرآن -->
+<div class="card"><div class="card-body">
+<h3>📖💻 مبرمج بالقرآن - درس + آية</h3>
+<p>كل درس برمجة مربوط بآية، اسمع الآية وانت بتتعلم.</p>
+<div style="display:flex;gap:8px">
+<button class="btn btn-yellow" style="flex:1" onclick="quranLesson('loop')">🔁 درس التكرار Loop</button>
+<button class="btn btn-green" style="flex:1" onclick="quranLesson('if')">🤔 درس الشرط If</button>
 </div>
+<div id="lessonBox" style="display:none">
+<div class="ayah-box" id="lessonAyah"></div>
+<audio id="lessonAudio" controls style="width:100%"></audio>
+<div class="code-box" id="lessonCode"></div>
+<p id="lessonExplain"></p>
+</div>
+<div class="card-body" style="padding:10px 0 0">
+<h3>📖 القرآن كله - اختار الشيخ والسورة</h3>
+<select id="sheikhSelect"><option value="ar.alafasy">مشاري العفاسي 🎧</option><option value="ar.ahmedajamy">أحمد العجمي 🎧</option><option value="ar.azizalili">عبد الباسط 🎧</option><option value="ar.husary">الحصري 🎧</option><option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option><option value="ar.minshawi">المنشاوي 🎧</option></select>
+<select id="surahSelect"><option value="1">الفاتحة</option><option value="18">الكهف</option><option value="36">يس</option><option value="55">الرحمن</option><option value="67">الملك</option><option value="112">الإخلاص</option><option value="113">الفلق</option><option value="114">الناس</option></select>
+<button class="btn btn-pink" onclick="playQuran()">▶️ شغل القرآن 🎧</button>
+<audio id="quranPlayer" controls style="width:100%"></audio>
+</div>
+</div></div>
 
-<!-- تواصل -->
-<div id="contact" style="display:none">
-<div class="card"><div class="card-body" style="text-align:center"><h3>📞 كلمني يا نجم 😎🔥</h3><p>حجز كورس، بوت، أي سؤال</p>
-<a class="btn btn-green" href="https://wa.me/201096275050">💬 واتساب 01096275050</a>
-<a class="btn btn-black" href="tel:01096275050">📞 فون 01096275050</a>
-<a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس برمجة">💻 احجز برمجة</a>
-<a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احفظ قرآن">📖 احجز قرآن</a>
+<!-- 3 : ابني موقعك في 10 دقايق -->
+<div class="card"><div class="card-body">
+<h3>🏗️✨ ابني موقعك في 10 دقايق - وتاخد لينك</h3>
+<p>اكتب اسمك، اختار لونك، والموقع هيتبني قدامك.</p>
+<input id="myName" placeholder="اسمك ايه؟ مثلا: هاجر ❤️">
+<input id="myJob" placeholder="بتعمل ايه؟ مثلا: بعمل كيك 🍰">
+<select id="myColor"><option value="#ec4899">وردي 💖</option><option value="#7c3aed">موف 💜</option><option value="#06b6d4">لبني 💙</option><option value="#22c55e">أخضر 💚</option><option value="#FFD700">دهبي 💛</option></select>
+<button class="btn btn-yellow" onclick="buildMySite()">🏗️ ابنِ موقعي دلوقتي ✨</button>
+<div id="mySitePreview" class="preview" style="display:none"></div>
+<button class="btn btn-green" id="copySiteBtn" style="display:none" onclick="copyMySite()">📋 انسخ كود موقعي</button>
+<p id="copyMsg" style="text-align:center;color:#22c55e;font-weight:900"></p>
 </div></div>
+
+<!-- 4 : تحدي كل يوم -->
+<div class="card"><div class="card-body">
+<h3>🔥 تحدي اليوم - زي لعبة</h3>
+<p>نقطك: <span class="counter" id="myPoints">0</span> | تحدي النهاردة 👇</p>
+<div style="background:#1e152e;border:2px dashed #ec4899;padding:14px;border-radius:16px;text-align:center">
+<h3 id="challengeQ">ايه الكود اللي بيطبع في بايثون؟</h3>
+<button class="btn btn-green" onclick="answerChallenge(true)">print("hello") ✅</button>
+<button class="btn btn-black" onclick="answerChallenge(false)">echo("hello") ❌</button>
+<p id="challengeMsg" style="font-weight:900"></p>
 </div>
+<h3 style="margin-top:14px">🏆 لوحة شرف أجدع ناس</h3>
+<div class="leader-row"><span><span class="rank">1</span> 👑 هاجر - صاحبة الموقع</span><span>🔥 9999</span></div>
+<div class="leader-row"><span><span class="rank" style="background:#ccc">2</span> 😎 أحمد</span><span>🔥 8500</span></div>
+<div class="leader-row"><span><span class="rank" style="background:#ff9900">3</span> 💎 مريم</span><span>🔥 7200</span></div>
+<div class="leader-row"><span><span class="rank">4</span> ⭐ انت</span><span>🔥 <span id="leaderPoints">0</span></span></div>
+</div></div>
+
+<!-- 5 : اسأل Eng Hagar -->
+<div class="card"><div class="card-body">
+<h3>🤖✨ اسأل Eng Hagar - وهترد عليك بالصوت</h3>
+<div class="chat-box" id="aiBox"><div class="chat-msg">🤖 <b>Eng Hagar:</b><br>أهلا يا قمر 😍 أنا Eng Hagar، اسأليني أي حاجة: بايثون، HTML، ذكاء اصطناعي، نكتة ✨</div></div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;color:#111;font-size:13px" onclick="askHagar('اشرحيلي بايثون')">🐍 بايثون</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;color:#111;font-size:13px" onclick="askHagar('يعني ايه ذكاء اصطناعي')">🤖 ذكاء اصطناعي</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;color:#111;font-size:13px" onclick="askHagar('قولي نكتة')">😂 نكتة</button>
+</div>
+<input id="aiInput" placeholder="اسألي Eng Hagar... 🤖" onkeypress="if(event.key==='Enter') sendHagar()">
+<button class="btn btn-purple" onclick="sendHagar()">🤖 ابعتي ✨</button>
+<button class="btn btn-pink" onclick="speakHagar()">🔊 اسمعي الرد بالصوت</button>
+</div></div>
+
+<!-- 6 : شغل حقيقي -->
+<div class="card"><div class="card-body">
+<h3>💰✨ شغل حقيقي - مش شرح وهمي</h3>
+<p>خلصتي درس؟ خدي شغلانة حقيقية صغيرة واعمليها وخدي تقييم.</p>
+<div class="job-row"><b>🍰 محل كيك عايز صفحة - 200 جنيه</b><br><span style="color:#aaa">اعملي صفحة فيها اسم المحل وصورة كيك وزرار واتساب</span><br><span class="badge">مبتدئ 🔥</span> <button class="btn btn-green" style="display:inline-block;padding:8px 16px;margin:6px 0 0" onclick="takeJob('محل كيك')">💰 خدي الشغلانة</button></div>
+<div class="job-row"><b>👗 محل ملابس عايز موقع صغير - 500 جنيه</b><br><span style="color:#aaa">3 صور + أسعار + زرار اطلب</span><br><span class="badge">متوسط ✨</span> <button class="btn btn-green" style="display:inline-block;padding:8px 16px;margin:6px 0 0" onclick="takeJob('محل ملابس')">💰 خدي الشغلانة</button></div>
+<div class="job-row"><b>🤖 حد عايز بوت واتساب بيرد - 1000 جنيه</b><br><span style="color:#aaa">بوت بيرد على كلمة سلام</span><br><span class="badge">متقدم 👑</span> <button class="btn btn-green" style="display:inline-block;padding:8px 16px;margin:6px 0 0" onclick="takeJob('بوت واتساب')">💰 خدي الشغلانة</button></div>
+<p id="jobMsg" style="text-align:center;color:#22c55e;font-weight:900"></p>
+</div></div>
+
+<!-- كورسات سريعة -->
+<h2 class="section-title">📚✨ <span>كورسات سريعة</span></h2>
+<div class="card"><div class="card-body"><h3>🐍 بايثون من الصفر</h3><p>أسهل لغة، هتعملي بيها ألعاب وبوتات.</p><div class="code-box">print("اهلا يا هاجر ❤️")</div><button class="btn btn-pink" onclick="askHagar('اشرحيلي بايثون')">🐍 اشرحيلي بايثون</button></div></div>
+<div class="card"><div class="card-body"><h3>🌐 HTML + CSS</h3><p>اعملي موقع زي ده بنفسك.</p><div class="code-box">&lt;h1&gt;انا هاجر&lt;/h1&gt;</div><button class="btn btn-blue" onclick="askHagar('اشرحيلي HTML')">🌐 اشرحيلي HTML</button></div></div>
+<div class="card"><div class="card-body"><h3>🤖 ذكاء اصطناعي</h3><p>يعني ايه AI وازاي تستخدميه صح.</p><button class="btn btn-purple" onclick="askHagar('يعني ايه ذكاء اصطناعي')">🤖 اشرحيلي AI</button></div></div>
 
 <div class="nav">
-<button class="active" onclick="showTab('code',this)">💻<br>برمجة</button>
-<button onclick="showTab('quran',this)">📖<br>قرآن</button>
-<button onclick="showTab('bot',this)">🤖<br>البوت</button>
-<button onclick="showTab('contact',this)">📞<br>كلمني</button>
+<button class="active" onclick="showTop(this)">🏠<br>الرئيسية</button>
+<button onclick="startVoiceCode()">🎤<br>اتكلم</button>
+<button onclick="quranLesson('loop')">📖<br>قرآن</button>
+<button onclick="document.getElementById('myName').scrollIntoView({behavior:'smooth'})">🏗️<br>ابني موقعك</button>
+<button onclick="sendHagar()">🤖<br>Eng Hagar</button>
+<button onclick="takeJob('محل كيك')">💰<br>شغل</button>
 </div>
 
 <script>
-function showTab(id,btn){['code','quran','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
-let allSurahs=[];
-fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{allSurahs=d.data;renderSurahs(allSurahs);});
-function renderSurahs(list){let g=document.getElementById('surahGrid');g.innerHTML='';list.forEach(s=>{let div=document.createElement('div');div.className='item';div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية</span>';div.onclick=()=>loadSurahByNum(s.number);g.appendChild(div);});}
-function filterSurahs(){let q=document.getElementById('searchInput').value;renderSurahs(allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())));}
-function showJuz(t){if(t=='all')renderSurahs(allSurahs);if(t=='عم')renderSurahs(allSurahs.filter(s=>s.number>=78));if(t=='تبارك')renderSurahs(allSurahs.filter(s=>s.number>=67&&s.number<=77));}
-let audios=[];let cur=0;
-async function loadSurahByNum(num){let sh=document.getElementById('sheikhSelect').value;let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sh}`);let d=await res.json();let s=d.data;document.getElementById('surahTitle').textContent=s.name+' - '+s.numberOfAyahs+' آية';let box=document.getElementById('ayahs');box.innerHTML='';audios=s.ayahs.map(a=>a.audio);cur=0;s.ayahs.forEach(a=>{let div=document.createElement('div');div.className='ayah';div.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;box.appendChild(div);});let p=document.getElementById('player');p.src=audios[0];p.play();p.onended=()=>{cur++;if(cur<audios.length){p.src=audios[cur];p.play();}};window.scrollTo({top:0,behavior:'smooth'});}
+let points = parseInt(localStorage.getItem('hagar_points')||'0');
+document.getElementById('myPoints').textContent = points;
+document.getElementById('leaderPoints').textContent = points;
+function addPoints(n){points+=n;localStorage.setItem('hagar_points',points);document.getElementById('myPoints').textContent=points;document.getElementById('leaderPoints').textContent=points;}
+function showTop(b){document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+
+// 1 - اتكلم مع الكود
+function makeCodeFromText(){
+  let t = (document.getElementById('textCodeInput').value || document.getElementById('voiceText').textContent).toLowerCase();
+  let code='', preview='';
+  if(t.includes('زرار') && t.includes('احمر')){code='<button style="background:red;color:white;padding:12px 20px;border-radius:20px;border:0">دوس عليا ❤️</button>'; preview='<button style="background:red;color:white;padding:12px 20px;border-radius:20px;border:0">دوس عليا ❤️</button>';}
+  else if(t.includes('عنوان')){code='<h1>انا هاجر 👩‍💻</h1>'; preview='<h1>انا هاجر 👩‍💻</h1>';}
+  else if(t.includes('صورة')){code='<img src="https://picsum.photos/300/200" style="border-radius:15px;width:100%">'; preview='<img src="https://picsum.photos/300/200" style="border-radius:15px;width:100%">';}
+  else if(t.includes('زرار')){code='<button style="background:#7c3aed;color:white;padding:12px 20px;border-radius:20px;border:0">زراري ✨</button>'; preview='<button style="background:#7c3aed;color:white;padding:12px 20px;border-radius:20px;border:0">زراري ✨</button>';}
+  else {code='<!-- جربي تقولي: عايز زرار أحمر -->\n<h1>اهلا بيكي يا هاجر ❤️</h1>'; preview='<h1>اهلا بيكي يا هاجر ❤️</h1>';}
+  document.getElementById('voiceCode').textContent = code;
+  let p=document.getElementById('voicePreview'); p.style.display='block'; p.innerHTML=preview;
+  addPoints(10); document.getElementById('voiceText').textContent='✅ عملتلك الكود + 10 نقط 🔥';
+}
+function startVoiceCode(){
+  document.getElementById('voiceText').textContent='🎤 بتكلم... قولي: عايز زرار أحمر';
+  let SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!SR){document.getElementById('voiceText').textContent='الموبايل مش داعم الصوت، اكتبي تحت 👇'; return;}
+  let rec=new SR(); rec.lang='ar-EG';
+  rec.onresult=(e)=>{document.getElementById('voiceText').textContent='قولتي: '+e.results[0][0].transcript; document.getElementById('textCodeInput').value=e.results[0][0].transcript; makeCodeFromText();};
+  rec.onerror=()=>{document.getElementById('voiceText').textContent='حاولي تاني، أو اكتبي تحت 👇';};
+  rec.start();
+}
+function askVoice(){ startVoiceCode(); }
+
+// 2 - برمجة + قرآن
+async function quranLesson(type){
+  document.getElementById('lessonBox').style.display='block';
+  if(type=='loop'){
+    document.getElementById('lessonAyah').innerHTML='<b>درس التكرار Loop 🔁</b><br>وَلَبِثُوا فِي كَهْفِهِمْ ثَلَاثَ مِائَةٍ سِنِينَ وَازْدَادُوا تِسْعًا - الكهف';
+    document.getElementById('lessonCode').textContent='for i in range(309):\n    print("صابرين ❤️")';
+    document.getElementById('lessonExplain').textContent='زي أهل الكهف قعدوا 309 سنة، الـ Loop بيكرر نفس الحاجة كذا مرة لوحده.';
+    document.getElementById('lessonAudio').src='https://cdn.islamic.network/quran/audio/128/ar.alafasy/18.mp3';
+  } else {
+    document.getElementById('lessonAyah').innerHTML='<b>درس الشرط If 🤔</b><br>إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ - الرعد';
+    document.getElementById('lessonCode').textContent='if ذاكرت:\n    print("هتنجحي 🔥")\nelse:\n    print("حاولي تاني")';
+    document.getElementById('lessonExplain').textContent='لو عملتي شرط، هيحصل حاجة. لو مذاكرتيش، مش هتنجحي. If يعني لو.';
+    document.getElementById('lessonAudio').src='https://cdn.islamic.network/quran/audio/128/ar.alafasy/13.mp3';
+  }
+  document.getElementById('lessonAudio').play();
+  addPoints(20);
+}
+function playQuran(){
+  let sh=document.getElementById('sheikhSelect').value;
+  let su=document.getElementById('surahSelect').value;
+  let p=document.getElementById('quranPlayer');
+  p.src=`https://cdn.islamic.network/quran/audio/128/${sh}/${su}.mp3`; p.play();
+}
+
+// 3 - ابني موقعك
+let mySiteCode='';
+function buildMySite(){
+  let name=document.getElementById('myName').value||'هاجر';
+  let job=document.getElementById('myJob').value||'مبرمجة';
+  let color=document.getElementById('myColor').value;
+  let box=document.getElementById('mySitePreview'); box.style.display='block';
+  box.innerHTML=`<h2 style="color:${color}">👩‍💻 ${name}</h2><p>انا ${job} ❤️</p><button style="background:${color};color:#fff;border:0;padding:10px 20px;border-radius:20px;font-weight:900">كلميني ✨</button><p style="margin-top:10px;color:#888">موقعك اتبنى في ثانية 😍</p>`;
+  mySiteCode=`<h1>${name}</h1><p>${job}</p>`;
+  document.getElementById('copySiteBtn').style.display='block';
+  addPoints(50);
+}
+function copyMySite(){ navigator.clipboard.writeText(mySiteCode); document.getElementById('copyMsg').textContent='✅ اتنسخ! الصقيه في ملف index.html وهيشتغل'; }
+
+// 4 - تحدي
+function answerChallenge(ok){
+  if(ok){ addPoints(20); document.getElementById('challengeMsg').textContent='✅ صح يا وحش! +20 نقطة 🔥'; }
+  else { document.getElementById('challengeMsg').textContent='❌ غلط، جربي تاني 😅'; }
+}
+
+// 5 - اسأل Eng Hagar
+let lastReply='';
+function askHagar(q){ document.getElementById('aiInput').value=q; sendHagar(); }
+function sendHagar(){
+  let inp=document.getElementById('aiInput'); let txt=inp.value.trim(); if(!txt) return;
+  let box=document.getElementById('aiBox'); box.innerHTML+=`<div class="chat-msg me">انت: ${txt}</div>`; inp.value='';
+  let r=getHagarReply(txt); lastReply=r;
+  box.innerHTML+=`<div class="chat-msg">🤖 <b>Eng Hagar:</b><br>${r}</div>`; box.scrollTop=box.scrollHeight;
+  speakText(r);
+}
+function getHagarReply(t){
+  let x=t.toLowerCase();
+  if(x.includes('بايثون')) return 'بايثون أسهل لغة يا قمر 🐍 جربي: print("اهلا يا هاجر") - print يعني اطبعي الجملة دي.';
+  if(x.includes('html')) return 'HTML هو عضم الموقع 🌐 يعني: <h1> ده عنوان كبير، <p> دي فقرة، <button> ده زرار.';
+  if(x.includes('ذكاء')) return 'الذكاء الاصطناعي يعني كمبيوتر بيفهم كلامك ويرد عليكي 🤖 زيي كده بالظبط!';
+  if(x.includes('نكتة')) return 'مرة واحد مبرمج راح يجيب لبن، أمه قالتلو هات 10، راح جاب 10 لبن 😂 عشان فاكرها Loop';
+  if(x.includes('سلام')) return 'سلامو عليكو يا قمر 😍 عاملة ايه؟ يلا نتعلم حاجة جديدة؟';
+  return `فهمتك 😍 بتسألي عن: ${t} - جربي تقولي: بايثون، HTML، ذكاء اصطناعي`;
+}
+function speakText(txt){ try{ let u=new SpeechSynthesisUtterance(txt.replace(/<[^>]*>/g,'')); u.lang='ar-EG'; speechSynthesis.speak(u);}catch(e){} }
+function speakHagar(){ if(lastReply) speakText(lastReply); }
+
+// 6 - شغل حقيقي
+function takeJob(job){
+  document.getElementById('jobMsg').textContent='🎉 مبروك! خدتي شغلانة: '+job+' - اعمليها وابعتيلنا صورتها وخدي تقييمك 💰';
+  addPoints(100);
+}
 </script>
 </body>
 </html>
